@@ -8,7 +8,7 @@ export function LanguageSwitcher() {
 
   return (
     <div
-      className="flex items-center gap-0.5 rounded-full border border-white/15 bg-white/10 p-1 backdrop-blur"
+      className="flex items-center gap-0.5 rounded-full border border-slate-300/70 bg-white/85 p-1 shadow-sm backdrop-blur"
       role="group"
       aria-label="Language"
     >
@@ -21,8 +21,8 @@ export function LanguageSwitcher() {
           aria-pressed={lang === l.code}
           className={`rounded-full px-3 py-1 text-sm font-semibold tracking-wide transition-all duration-200 ${
             lang === l.code
-              ? 'bg-white text-teal-900 shadow-sm'
-              : 'text-white/75 hover:text-white hover:bg-white/10'
+              ? 'bg-teal-700 text-white shadow-sm'
+              : 'text-teal-950 hover:bg-teal-50 hover:text-teal-700'
           }`}
         >
           {l.short}
