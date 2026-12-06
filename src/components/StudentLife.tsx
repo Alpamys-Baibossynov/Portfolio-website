@@ -1,13 +1,11 @@
-import { Bike, Book, Camera, Crown, Globe, Guitar, Trophy } from 'lucide-react';
+import { Book, Film, Gamepad2, Trophy, Utensils } from 'lucide-react';
 import { useLanguage } from '@/useLanguage';
 
 const iconMap = {
-  camera: Camera,
-  chess: Crown,
-  bike: Bike,
-  guitar: Guitar,
   book: Book,
-  globe: Globe,
+  gamepad: Gamepad2,
+  utensils: Utensils,
+  film: Film,
 } as const;
 
 export function Subjects() {
@@ -91,25 +89,4 @@ export function Achievements() {
   );
 }
 
-export function Activities() {
-  const { t } = useLanguage();
-  return (
-    <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-      <h2 className="text-3xl font-bold tracking-tight text-teal-950">{t.activities.title}</h2>
-      <div className="mt-8 grid gap-5 md:grid-cols-3">
-        {t.activities.items.map((a) => (
-          <article
-            key={a.name}
-            className="flex flex-col rounded-2xl bg-gradient-to-b from-slate-50 to-white p-7 ring-1 ring-slate-200 transition hover:ring-teal-300 hover:shadow-lg hover:shadow-teal-900/5"
-          >
-            <span className="w-fit rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-900">
-              {a.role}
-            </span>
-            <h3 className="mt-4 font-bold text-slate-900">{a.name}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600">{a.detail}</p>
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}
+

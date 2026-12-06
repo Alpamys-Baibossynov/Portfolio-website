@@ -2,7 +2,7 @@ import { LanguageProvider } from '@/useLanguage';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { About, Education } from '@/components/Education';
-import { Achievements, Activities, Hobbies, Subjects } from '@/components/StudentLife';
+import { Achievements, Hobbies, Subjects } from '@/components/StudentLife';
 import { Plans, Projects } from '@/components/ProjectsPlans';
 import { Contact, Footer } from '@/components/ContactFooter';
 
@@ -18,7 +18,6 @@ function App() {
           <Subjects />
           <Hobbies />
           <Achievements />
-          <Activities />
           <Projects />
           <Plans />
           <Contact />
