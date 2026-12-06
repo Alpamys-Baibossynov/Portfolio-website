@@ -7,7 +7,7 @@ export const languages: { code: Lang; label: string; short: string }[] = [
 ];
 
 export interface Copy {
-  nav: { about: string; education: string; life: string; projects: string; plans: string; contact: string };
+  nav: { about: string; education: string; hobbies: string; achievements: string; projects: string; plans: string; contact: string };
   hero: {
     name: string;
     role: string;
@@ -61,7 +61,7 @@ export interface Copy {
 
 export const copy: Record<Lang, Copy> = {
   en: {
-    nav: { about: 'About', education: 'Education', life: 'Student Life', projects: 'Projects', plans: 'Plans', contact: 'Contact' },
+    nav: { about: 'About', education: 'Education', hobbies: 'Hobbies', achievements: 'Achievements', projects: 'Projects', plans: 'Plans', contact: 'Contact' },
     hero: {
       name: 'Baibossynov Alpamys',
       role: 'Information Systems student at KBTU',
@@ -192,7 +192,7 @@ export const copy: Record<Lang, Copy> = {
     },
   },
   ru: {
-    nav: { about: 'О себе', education: 'Образование', life: 'Студенческая жизнь', projects: 'Проекты', plans: 'Планы', contact: 'Контакты' },
+    nav: { about: 'О себе', education: 'Образование', hobbies: 'Увлечения', achievements: 'Достижения', projects: 'Проекты', plans: 'Планы', contact: 'Контакты' },
     hero: {
       name: 'Байбоссынов Алпамыс',
       role: 'Студент КБТУ по специальности «Информационные системы»',
@@ -323,7 +323,7 @@ export const copy: Record<Lang, Copy> = {
     },
   },
   kk: {
-    nav: { about: 'Мен туралы', education: 'Білім', life: 'Студент өмірі', projects: 'Жобалар', plans: 'Жоспарлар', contact: 'Байланыс' },
+    nav: { about: 'Мен туралы', education: 'Білім', hobbies: 'Қызығушылықтар', achievements: 'Жетістіктер', projects: 'Жобалар', plans: 'Жоспарлар', contact: 'Байланыс' },
     hero: {
       name: 'Байбосынов Алпамыс',
       role: 'ҚБТУ студенті, «Ақпараттық жүйелер» мамандығы',

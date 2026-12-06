@@ -33,7 +33,7 @@ export function Subjects() {
 export function Hobbies() {
   const { t } = useLanguage();
   return (
-    <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+    <section id="hobbies" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
       <h2 className="text-3xl font-bold tracking-tight text-teal-950">{t.hobbies.title}</h2>
       <p className="mt-2 text-slate-500">{t.hobbies.subtitle}</p>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -60,7 +60,7 @@ export function Hobbies() {
 export function Achievements() {
   const { t } = useLanguage();
   return (
-    <section className="bg-teal-50/70 py-20">
+    <section id="achievements" className="bg-teal-50/70 py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-3xl font-bold tracking-tight text-teal-950">{t.achievements.title}</h2>
         <ol className="mt-8 space-y-4">

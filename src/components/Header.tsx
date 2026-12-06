@@ -18,7 +18,8 @@ export function Header() {
   const links = [
     { href: '#about', label: t.nav.about },
     { href: '#education', label: t.nav.education },
-    { href: '#life', label: t.nav.life },
+    { href: '#hobbies', label: t.nav.hobbies },
+    { href: '#achievements', label: t.nav.achievements },
     { href: '#projects', label: t.nav.projects },
     { href: '#plans', label: t.nav.plans },
     { href: '#contact', label: t.nav.contact },
