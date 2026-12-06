@@ -8,13 +8,13 @@ export const languages: { code: Lang; label: string; short: string }[] = [
 
 export interface Copy {
   nav: { about: string; education: string; hobbies: string; achievements: string; projects: string; plans: string; contact: string };
+  aria: { openMenu: string; language: string; skipToContent: string };
   hero: {
     name: string;
     role: string;
     tagline: string;
     ctaProjects: string;
     ctaContact: string;
-    photoAlt: string;
   };
   about: { title: string; body: string };
   education: {
@@ -69,8 +69,8 @@ export const copy: Record<Lang, Copy> = {
         'Welcome to my portfolio. I am a student and I like to improve every day and learn something new',
       ctaProjects: 'See my projects',
       ctaContact: 'Get in touch',
-      photoAlt: 'Portrait of Alpamys',
     },
+    aria: { openMenu: 'Menu', language: 'Language', skipToContent: 'Skip to content' },
     about: {
       title: 'A short introduction',
       body:
@@ -187,7 +187,7 @@ export const copy: Record<Lang, Copy> = {
     privacy: {
       title: 'Privacy statement',
       body:
-        'This site is a simple public portfolio. It contains no private identifiers, home addresses, phone numbers, grades, or login forms, and it does not collect or store any personal data from visitors. Links point only to public pages. If you have concerns, write to me and I will gladly answer',
+        'This site is a simple public portfolio. It contains no private identifiers, home addresses, phone numbers, grades, or login forms. It collects no personal data; the only thing saved is your chosen language, kept in your own browser. Links point only to public pages. If you have concerns, write to me and I will gladly answer',
       copyright: '© 2026 Baibossynov Alpamys. Built with care',
     },
   },
@@ -200,8 +200,8 @@ export const copy: Record<Lang, Copy> = {
         'Добро пожаловать в моё портфолио. Я студент и мне нравится постоянное саморазвитие и изучение чего-то нового',
       ctaProjects: 'Мои проекты',
       ctaContact: 'Связаться',
-      photoAlt: 'Портрет Алпамыса',
     },
+    aria: { openMenu: 'Меню', language: 'Язык', skipToContent: 'Перейти к содержимому' },
     about: {
       title: 'Коротко о себе',
       body:
@@ -318,7 +318,7 @@ export const copy: Record<Lang, Copy> = {
     privacy: {
       title: 'Заявление о приватности',
       body:
-        'Этот сайт - простое публичное портфолио. Здесь нет личных идентификаторов, адресов, телефонов, оценок и форм входа, а также сайт не собирает и не хранит персональные данные посетителей. Ссылки ведут только на открытые страницы. Если у вас есть вопросы, напишите мне - я с радостью отвечу',
+        'Этот сайт — простое публичное портфолио. Здесь нет личных идентификаторов, адресов, телефонов, оценок и форм входа. Персональные данные не собираются; единственное, что сохраняется, — выбранный язык в вашем браузере. Ссылки ведут только на открытые страницы. Если у вас есть вопросы, напишите мне — я с радостью отвечу.',
       copyright: '© 2026 Байбосынов Алпамыс. Сделано с заботой',
     },
   },
@@ -331,8 +331,8 @@ export const copy: Record<Lang, Copy> = {
         'Портфолиоға қош келдіңіз. Мен студентпін және әрдайым жақсаруға тырысамын',
       ctaProjects: 'Жобаларым',
       ctaContact: 'Хабарласу',
-      photoAlt: 'Алпамыстың портреті',
     },
+    aria: { openMenu: 'Мәзір', language: 'Тіл', skipToContent: 'Мазмұнға өту' },
     about: {
       title: 'Қысқаша өзім туралы',
       body:
@@ -449,7 +449,7 @@ export const copy: Record<Lang, Copy> = {
     privacy: {
       title: 'Құпиялық мәлімдемесі',
       body:
-        'Бұл сайт - қарапайым ашық портфолио. Мұнда жеке идентификаторлар, мекенжайлар, телефон нөмірлері, бағалар және кіру формалары жоқ, келушілердің жеке деректері жиналмайды да сақталмайды. Сілтемелер тек ашық беттерге апарады. Сұрағыңыз болса, жазуға болады - қуана жауап беремін',
+        'Бұл сайт — қарапайым ашық портфолио. Мұнда жеке идентификаторлар, мекенжайлар, телефон нөмірлері, бағалар және кіру формалары жоқ. Жеке деректер жиналмайды; сақталатын жалғыз нәрсе — қалауыңыз бойынша таңдалған тіл, ол тек сіздің браузеріңізде сақталады. Сілтемелер тек ашық беттерге апарады. Сұрағыңыз болса, жазуға болады — қуана жауап беремін.',
       copyright: '© 2026 Байбосынов Алпамыс. Қамқорлықпен жасалған',
     },
   },

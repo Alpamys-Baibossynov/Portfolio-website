@@ -12,8 +12,8 @@ export function Hero() {
         <div className="absolute -right-24 top-24 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
       </div>
 
-      <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-10 px-4 pb-20 pt-32 text-center sm:px-6 md:flex-row md:pt-40 md:pb-28 md:text-left">
-        <div className="flex-1">
+      <div className="relative mx-auto max-w-6xl px-4 pb-20 pt-32 sm:px-6 md:pt-40 md:pb-28">
+        <div className="max-w-2xl">
           <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-medium text-teal-100 ring-1 ring-inset ring-white/15">
             <Sparkles className="h-4 w-4" aria-hidden />
             {t.hero.role}
@@ -21,10 +21,10 @@ export function Hero() {
           <h1 className="mt-6 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
             {t.hero.name}
           </h1>
-          <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-teal-100/85 sm:text-lg md:mx-0">
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-teal-100/85 sm:text-lg">
             {t.hero.tagline}
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
+          <div className="mt-8 flex flex-wrap justify-center gap-3 sm:justify-start">
             <a
               href="#projects"
               className="rounded-full bg-teal-400 px-6 py-3 text-sm font-semibold text-teal-950 shadow-lg shadow-teal-500/25 transition hover:bg-teal-300 hover:-translate-y-0.5"
@@ -38,16 +38,6 @@ export function Hero() {
               {t.hero.ctaContact}
             </a>
           </div>
-        </div>
-
-        <div className="relative flex-1 md:max-w-sm">
-          <div className="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-teal-400/30 to-emerald-400/20 blur-2xl" aria-hidden />
-          <img
-            src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=640"
-            alt={t.hero.photoAlt}
-            loading="eager"
-            className="relative aspect-[4/5] w-full rounded-3xl object-cover shadow-2xl ring-1 ring-white/20"
-          />
         </div>
       </div>
 

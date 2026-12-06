@@ -11,9 +11,18 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 const STORAGE_KEY = 'portfolio-lang';
 
+function safeStorage(): Storage | null {
+  try {
+    return window.localStorage;
+  } catch {
+    return null;
+  }
+}
+
 function detectInitialLang(): Lang {
   if (typeof window === 'undefined') return 'en';
-  const saved = window.localStorage.getItem(STORAGE_KEY);
+  const storage = safeStorage();
+  const saved = storage?.getItem(STORAGE_KEY);
   if (saved === 'en' || saved === 'ru' || saved === 'kk') return saved;
   const browser = window.navigator.language.toLowerCase();
   if (browser.startsWith('ru')) return 'ru';
@@ -26,7 +35,11 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = lang === 'kk' ? 'kk' : lang;
-    window.localStorage.setItem(STORAGE_KEY, lang);
+    try {
+      safeStorage()?.setItem(STORAGE_KEY, lang);
+    } catch {
+      // storage unavailable (private mode); language just won't persist
+    }
   }, [lang]);
 
   const setLang = (next: Lang) => setLangState(next);

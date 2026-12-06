@@ -2,7 +2,7 @@ import { useLanguage } from '@/useLanguage';
 import { languages, type Lang } from '@/content';
 
 export function LanguageSwitcher() {
-  const { lang, setLang } = useLanguage();
+  const { lang, setLang, t } = useLanguage();
 
   const choose = (next: Lang) => setLang(next);
 
@@ -10,7 +10,7 @@ export function LanguageSwitcher() {
     <div
       className="flex items-center gap-0.5 rounded-full border border-slate-300/70 bg-white/85 p-1 shadow-sm backdrop-blur"
       role="group"
-      aria-label="Language"
+      aria-label={t.aria.language}
     >
       {languages.map((l) => (
         <button

@@ -40,9 +40,9 @@ export function Footer() {
             <Lock className="h-4 w-4" aria-hidden />
             {t.privacy.title}
           </h3>
-          <p className="mt-3 text-sm leading-relaxed text-white/60">{t.privacy.body}</p>
+          <p className="mt-3 text-sm leading-relaxed text-white/75">{t.privacy.body}</p>
         </div>
-        <p className="mt-8 text-center text-xs text-white/40">{t.privacy.copyright}</p>
+        <p className="mt-8 text-center text-xs text-white/65">{t.privacy.copyright}</p>
       </div>
     </footer>
   );

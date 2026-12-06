@@ -26,7 +26,14 @@ export function Header() {
   ];
 
   return (
-    <header
+    <>
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-teal-700 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+      >
+        {t.aria.skipToContent}
+      </a>
+      <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled ? 'bg-white/90 shadow-md shadow-teal-900/5 backdrop-blur' : 'bg-transparent'
       }`}
@@ -49,7 +56,7 @@ export function Header() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-1 lg:flex">
           {links.map((l) => (
             <a
               key={l.href}
@@ -69,10 +76,10 @@ export function Header() {
           <LanguageSwitcher />
           <button
             type="button"
-            aria-label="Menu"
+            aria-label={t.aria.openMenu}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className={`flex h-9 w-9 items-center justify-center rounded-xl transition-colors md:hidden ${
+            className={`flex h-9 w-9 items-center justify-center rounded-xl transition-colors lg:hidden ${
               scrolled ? 'bg-teal-50 text-teal-900' : 'bg-white/15 text-white backdrop-blur'
             }`}
           >
@@ -84,7 +91,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-slate-100 bg-white px-4 pb-4 pt-2 shadow-lg md:hidden">
+        <nav className="border-t border-slate-100 bg-white px-4 pb-4 pt-2 shadow-lg lg:hidden">
           {links.map((l) => (
             <a
               key={l.href}
@@ -97,6 +104,7 @@ export function Header() {
           ))}
         </nav>
       )}
-    </header>
+      </header>
+    </>
   );
 }
